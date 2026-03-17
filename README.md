@@ -1,4 +1,9 @@
 # 🎥 YouTube Trending Video Analytics
+## 🚀 Live Project Highlights
+- 📊 Advanced EDA performed
+- 🤖 Machine Learning (KMeans Clustering)
+- 📈 Professional visualizations
+- 🌍 Multi-feature analysis (engagement, time, category)
 
 ## 📌 Project Overview
 
